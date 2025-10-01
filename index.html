@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="dashbord.js"></script>
+</head>
+<body>
+  <title>Student Personal Dashboard</title>
+</head><center>
+<body style="background-color: aqua;">
+  <h1>Student Dashboard</h1>
+
+
+  <section id="profile">
+    <h2>Profile</h2>
+    <form id="profileForm">
+      <input type="text" id="name" placeholder="Enter Name" required><br><br>
+      <input type="number" id="birthYear" placeholder="Enter Birth Year" required><br><br>
+      <input type="text" id="city" placeholder="Enter City" required><br><br>
+      <button type="submit">Save Info</button>
+    </form>
+    <div id="profileOutput"></div>
+  </section>
+
+  
+  <section id="ageChecker">
+    <h2>Age Checker</h2>
+    <button onclick="checkAge()">Check Age</button>
+    <div id="ageOutput"></div>
+  </section>
+
+  
+  <section id="greeting">
+    <h2>Greeting</h2>
+    <button onclick="showGreeting()">Show Greeting</button>
+    <div id="greetOutput"></div>
+  </section>
+
+  
+  <section id="calculator">
+    <h2>Calculator</h2>
+    <input type="number" id="num1" placeholder="First Number"><br><br>
+    <input type="number" id="num2" placeholder="Second Number"><br>
+    <button onclick="calculate('add')">+</button><br>
+    <button onclick="calculate('sub')">-</button><br>
+    <button onclick="calculate('mul')">*</button><br>
+    <button onclick="calculate('div')">/</button><br>
+    <div id="calcOutput"></div>
+  </section>
+
+  
+  <section id="quotes">
+    <h2>Motivational Quote</h2>
+    <button onclick="showQuote()">Show Quote</button>
+    <div id="quoteOutput"></div>
+  </section>
+
+
+  <script src="dashbord.js"></script>
+</body>
+</html>
+
+</body>
+</center>
+</html>
+<style>
+  input{
+    border-radius: 20px;
+  }
+</style>
